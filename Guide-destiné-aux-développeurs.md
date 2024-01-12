@@ -1,1 +1,0 @@
-Guide destiné aux développeurs
