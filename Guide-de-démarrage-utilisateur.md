@@ -31,13 +31,14 @@ Parsing de données de cours et logging des activités pour le dépannage et le 
 
 # Utilisation
 
-•	Planification de Cours: Utilisez getParsedCourses pour récupérer les données des cours, puis getSalles pour trouver les salles disponibles.
+### Planification de Cours:
+Utilisez getParsedCourses pour récupérer les données des cours, puis getSalles pour trouver les salles disponibles.
 
-•	Gestion du Calendrier: Ajoutez, supprimez, ou modifiez des événements dans le calendrier en utilisant les fonctions appropriées.
+### Gestion du Calendrier: Ajoutez, supprimez, ou modifiez des événements dans le calendrier en utilisant les fonctions appropriées.
 
-•	Détection de Conflits: Avant de planifier des événements, utilisez checkOverlap pour éviter les chevauchements.
+### Détection de Conflits: Avant de planifier des événements, utilisez checkOverlap pour éviter les chevauchements.
 
-•	Interface en Ligne de Commande: Accédez aux fonctionnalités via la ligne de commande pour une gestion rapide et efficace.
+### Interface en Ligne de Commande: Accédez aux fonctionnalités via la ligne de commande pour une gestion rapide et efficace.
 
 Conclusion
 DigitalDynastie offre une solution intégrée pour la gestion des cours et des salles dans les établissements éducatifs, en simplifiant la planification et la coordination des ressources et des horaires.
