@@ -11,10 +11,10 @@ Outre ses fonctionnalités pédagogiques, DigitalDynastie aide l'administration 
 # Fonctionnalités Clés
 ## Gestion des Cours et Salles
 
-getParsedCourses(): Récupère les informations des cours depuis un fichier de données.
-
+commande calendar getParsedCourses(): Récupère les informations des cours depuis un fichier de données.
+salles
 getSalles(cours): Trouve les salles associées à un cours spécifique.
-
+capacite
 getCapacite(salle, logger): Détermine la capacité maximale d'une salle donnée.
 
 ## Gestion du Calendrier
