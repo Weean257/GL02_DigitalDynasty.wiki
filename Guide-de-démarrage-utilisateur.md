@@ -3,8 +3,11 @@ DigitalDynastie est un système de gestion de salles et de cours pour les établ
 
 # Fonctionnalités Clés
 ## 1.	Gestion des Cours et Salles
+
 •	getParsedCourses(): Récupère les informations des cours depuis un fichier de données.
+
 •	getSalles(cours): Trouve les salles associées à un cours spécifique.
+
 •	getCapacite(salle, logger): Détermine la capacité maximale d'une salle donnée.
 
 ## 2.	Gestion du Calendrier
