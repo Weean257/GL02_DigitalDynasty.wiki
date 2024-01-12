@@ -9,13 +9,25 @@ DigitalDynastie se présente sous la forme d'un utilitaire en ligne de commande.
 Outre ses fonctionnalités pédagogiques, DigitalDynastie aide l'administration de l'université à effectuer un suivi efficace de l'utilisation des salles, offrant une vue d'ensemble sur le taux d'occupation et permettant une meilleure planification des ressources. Cette initiative s'inscrit dans une démarche d'amélioration continue des services offerts par l'Université Centrale de la République de Sealand.
 
 # Fonctionnalités Clés
-## Gestion des Cours et Salles
 
-commande calendar getParsedCourses(): Récupère les informations des cours depuis un fichier de données.
+## Gestion des cours et des salles
+
+
+* commande calendar getParsedCourses(): Récupère les informations des cours depuis un fichier de données.
 salles
-getSalles(cours): Trouve les salles associées à un cours spécifique.
+1. getSalles(cours): Trouve les salles associées à un cours spécifique.
 capacite
-getCapacite(salle, logger): Détermine la capacité maximale d'une salle donnée.
+> getCapacite(salle, logger): Détermine la capacité maximale d'une salle donnée.
+
+
+
+***
+FreeRoom getRoom()
+FreeHour getHour()
+quality getPersedCourses()
+data getParsedCourses()
+room-occupency getParsedCourses()
+
 
 ## Gestion du Calendrier
 Fonctions pour ajouter, supprimer et modifier des événements dans un calendrier.
