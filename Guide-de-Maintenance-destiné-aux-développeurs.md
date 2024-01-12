@@ -18,21 +18,27 @@ Parser.js : Module de parsing pour les données des cours.
 # Chemins d'Évolution à Moyen Terme
 ## 1.	Amélioration de la Gestion des Salles
 •	Ajouter la gestion des ressources de la salle (équipements, capacités techniques).
+
 •	Intégrer un système de réservation dynamique basé sur les préférences des utilisateurs.
 ## 2.	Extension du Système de Calendrier
 •	Implémenter une synchronisation avec des calendriers externes (Google Calendar, Outlook).
+
 •	Ajouter des fonctionnalités de notification et de rappel.
 ## 3.	Optimisation du Parser
 •	Améliorer la robustesse du parser pour gérer différents formats de données.
+
 •	Intégrer une fonctionnalité de mise à jour en temps réel des données de cours.
 ## 4.	Amélioration de l'Interface Utilisateur
 •	Développer une interface graphique pour une gestion plus intuitive.
+
 •	Intégrer des fonctionnalités de reporting et d'analyse des données.
 ## 5.	Sécurité et Performance
 •	Renforcer la sécurité des données, notamment pour la protection des informations personnelles.
+
 •	Optimiser les performances pour gérer un grand nombre d'utilisateurs simultanés.
 ## 6.	Tests et Documentation
 •	Élargir la couverture des tests pour assurer une meilleure qualité.
+
 •	Mettre à jour régulièrement la documentation pour faciliter la maintenance.
 # Conclusion
 
