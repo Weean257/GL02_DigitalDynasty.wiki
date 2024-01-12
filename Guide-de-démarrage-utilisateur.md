@@ -12,22 +12,13 @@ Outre ses fonctionnalités pédagogiques, DigitalDynastie aide l'administration 
 
 ## Gestion des cours et des salles
 
-
-* commande calendar getParsedCourses(): Récupère les informations des cours depuis un fichier de données.
-salles
-1. getSalles(cours): Trouve les salles associées à un cours spécifique.
-capacite
-> getCapacite(salle, logger): Détermine la capacité maximale d'une salle donnée.
-
-
-
-***
-FreeRoom getRoom()
-FreeHour getHour()
-quality getPersedCourses()
-data getParsedCourses()
-room-occupency getParsedCourses()
-
+* commande "calendar" -> fonction getParsedCourses(): Récupère les informations des cours depuis un fichier de données.
+* commande "salles" -> fonction getSalles(cours): Trouve les salles associées à un cours spécifique.
+* commande "capacite" -> getCapacite(salle): Détermine la capacité maximale d'une salle donnée.
+* commande "FreeRoom" -> getRoom(creneau): Renvoie la liste des salles inoccupées à un créneau
+* commande "FreeHour " -> getHour(Salle): Renvoie la liste des Créneaux disponibles d’une salle
+* commande "quality " -> getPersedCourses(): Vérifie la qualité des données
+* commande room-occupency -> getPersedCourses(): Vérifie le taux d’occupation
 
 ## Gestion du Calendrier
 Fonctions pour ajouter, supprimer et modifier des événements dans un calendrier.
