@@ -2,15 +2,19 @@
 
 ## 1.	Modules Fonctionnels
 •	RoomFunction.js : Gestion des salles, conversion des heures.
+
 •	CoursFunction.js : Récupération des cours, recherche de salles associées.
+
 •	calendar.js : Fonctions de gestion du calendrier.
+
 •	overlap.js : Détection de chevauchements entre événements.
+
 ## 2.	Tests Unitaires
-•	Fichiers .spec.js : Tests pour chaque module principal.
+Fichiers .spec.js : Tests pour chaque module principal.
 ## 3.	Interface en Ligne de Commande
-•	caporalCli.js : Interface CLI pour interagir avec le programme.
+caporalCli.js : Interface CLI pour interagir avec le programme.
 ## 4.	Parser
-•	Parser.js : Module de parsing pour les données des cours.
+Parser.js : Module de parsing pour les données des cours.
 # Chemins d'Évolution à Moyen Terme
 ## 1.	Amélioration de la Gestion des Salles
 •	Ajouter la gestion des ressources de la salle (équipements, capacités techniques).
@@ -31,4 +35,5 @@
 •	Élargir la couverture des tests pour assurer une meilleure qualité.
 •	Mettre à jour régulièrement la documentation pour faciliter la maintenance.
 # Conclusion
+
 Le projet DigitalDynastie offre un cadre robuste pour la gestion des salles et des cours. Les évolutions suggérées visent à améliorer l'expérience utilisateur, la flexibilité et l'efficacité du système tout en assurant sa pérennité et sa scalabilité.
